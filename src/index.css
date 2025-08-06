@@ -1,0 +1,141 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Pokemon-themed design system with vibrant colors and type-specific themes */
+
+@layer base {
+  :root {
+    /* Base colors inspired by Pokemon */
+    --background: 220 20% 97%;
+    --foreground: 220 15% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 15% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 15% 15%;
+
+    /* Pokemon-inspired primary (Pokeball red) */
+    --primary: 0 85% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Pokemon blue secondary */
+    --secondary: 210 100% 92%;
+    --secondary-foreground: 210 100% 20%;
+
+    --muted: 220 20% 95%;
+    --muted-foreground: 220 15% 50%;
+
+    /* Pokemon yellow accent */
+    --accent: 50 100% 88%;
+    --accent-foreground: 50 100% 20%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 20% 88%;
+    --input: 220 20% 95%;
+    --ring: 0 85% 60%;
+
+    --radius: 0.75rem;
+
+    /* Pokemon type colors */
+    --fire: 15 85% 55%;
+    --water: 210 85% 55%;
+    --grass: 120 60% 45%;
+    --electric: 50 95% 65%;
+    --psychic: 320 60% 65%;
+    --ice: 190 70% 70%;
+    --dragon: 260 60% 50%;
+    --dark: 240 15% 25%;
+    --fairy: 320 70% 80%;
+    --poison: 280 70% 50%;
+    --ground: 35 70% 50%;
+    --flying: 220 80% 70%;
+    --bug: 70 60% 45%;
+    --rock: 35 40% 40%;
+    --ghost: 260 30% 40%;
+    --steel: 220 15% 65%;
+    --fighting: 0 75% 45%;
+    --normal: 35 20% 70%;
+
+    /* Gradients */
+    --gradient-pokeball: linear-gradient(135deg, hsl(0 85% 60%), hsl(0 75% 50%));
+    --gradient-discovery: linear-gradient(135deg, hsl(210 100% 92%), hsl(50 100% 88%));
+    --gradient-collection: linear-gradient(135deg, hsl(320 70% 80%), hsl(210 85% 55%));
+    
+    /* Shadows */
+    --shadow-card: 0 4px 20px -4px hsl(var(--primary) / 0.1);
+    --shadow-card-hover: 0 8px 30px -4px hsl(var(--primary) / 0.2);
+    --shadow-pokemon: 0 6px 25px -5px hsl(220 15% 15% / 0.15);
+    
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
